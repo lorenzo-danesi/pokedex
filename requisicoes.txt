@@ -1,0 +1,19 @@
+﻿
+Requisição HTTP
+
+URL: https://pokeapi.co/api/v2/pokemon
+     ${Endereço}/${path = caminho de identificação de recurso}
+
+Request Method: GET | POST | PUT | DELETE
+
+Request Headers:
+  content-type: application/json
+
+Request BODY:
+{
+  "1": "teste";
+}
+
+Status Code: 201
+
+Response Headers
